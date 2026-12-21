@@ -1,0 +1,19 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+NP_172465.1          -          Shikimate_DH         PF01488.27   8.5e-43  147.1   0.1     2e-42  145.9   0.1   1.7   1   0   0   1   1   1   1 Glutamyl-tRNA reductase family protein [Arabidopsis thaliana]
+NP_176125.1          -          Shikimate_DH         PF01488.27   2.1e-42  145.9   0.0   5.1e-42  144.6   0.0   1.7   1   0   0   1   1   1   1 Glutamyl-tRNA reductase family protein [Arabidopsis thaliana]
+NP_180683.1          -          Shikimate_DH         PF01488.27   5.9e-42  144.4   0.0   1.1e-41  143.5   0.0   1.5   1   0   0   1   1   1   1 Glutamyl-tRNA reductase family protein [Arabidopsis thaliana]
+NP_187286.1          -          Shikimate_DH         PF01488.27   1.6e-11   45.8   0.0   5.4e-11   44.1   0.0   1.9   1   0   0   1   1   1   1 dehydroquinate dehydratase, putative / shikimate dehydrogenase [Arabidopsis thaliana]
+NP_200093.1          -          Shikimate_DH         PF01488.27   2.8e-10   41.8   0.0   5.2e-10   40.9   0.0   1.3   1   0   0   1   1   1   1 NAD(P)-binding Rossmann-fold superfamily protein [Arabidopsis thaliana]
+NP_194641.1          -          Shikimate_DH         PF01488.27   2.3e-07   32.4   0.0   3.7e-07   31.7   0.0   1.3   1   0   0   1   1   1   1 6-phosphogluconate dehydrogenase family protein [Arabidopsis thaliana]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      data/s1/PF01488.hmm
+# Target file:     -
+# Option settings: hmmsearch --tblout data/s1/hmm_results/GCF_000001735.4.PF01488.tbl --noali --cut_ga --cpu 2 data/s1/PF01488.hmm - 
+# Current dir:     /Users/eugenianikonorova/Documents/ITMO/Second_year/SDH_plant_promoters
+# Date:            Mon Dec 21 11:32:46 2026
+# [ok]

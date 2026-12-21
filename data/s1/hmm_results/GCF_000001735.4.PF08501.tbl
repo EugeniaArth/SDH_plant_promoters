@@ -1,0 +1,14 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+NP_187286.1          -          Shikimate_dh_N       PF08501.18   1.3e-27   97.2   0.0   2.9e-27   96.1   0.0   1.6   1   0   0   1   1   1   1 dehydroquinate dehydratase, putative / shikimate dehydrogenase [Arabidopsis thaliana]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      data/s1/PF08501.hmm
+# Target file:     -
+# Option settings: hmmsearch --tblout data/s1/hmm_results/GCF_000001735.4.PF08501.tbl --noali --cut_ga --cpu 2 data/s1/PF08501.hmm - 
+# Current dir:     /Users/eugenianikonorova/Documents/ITMO/Second_year/SDH_plant_promoters
+# Date:            Mon Dec 21 11:32:46 2026
+# [ok]

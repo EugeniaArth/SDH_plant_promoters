@@ -1,0 +1,18 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+XP_002314474.1       -          Shikimate_dh_N       PF08501.18   1.6e-25   90.6   0.0   3.6e-25   89.5   0.0   1.6   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic [Populus trichocarpa]
+XP_024440456.1       -          Shikimate_dh_N       PF08501.18   1.6e-23   84.2   0.0   4.5e-23   82.8   0.0   1.8   2   0   0   2   2   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic [Populus trichocarpa]
+XP_024439669.2       -          Shikimate_dh_N       PF08501.18   3.3e-22   80.0   0.0   1.4e-21   78.0   0.0   2.2   2   0   0   2   2   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic [Populus trichocarpa]
+XP_002319582.1       -          Shikimate_dh_N       PF08501.18   1.5e-20   74.7   0.0   3.5e-20   73.5   0.0   1.7   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic [Populus trichocarpa]
+XP_006382692.1       -          Shikimate_dh_N       PF08501.18   2.6e-20   73.9   0.0   8.2e-20   72.3   0.0   1.9   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic [Populus trichocarpa]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      data/s1/PF08501.hmm
+# Target file:     -
+# Option settings: hmmsearch --tblout data/s1/hmm_results/GCF_000002775.5.PF08501.tbl --noali --cut_ga --cpu 2 data/s1/PF08501.hmm - 
+# Current dir:     /Users/eugenianikonorova/Documents/ITMO/Second_year/SDH_plant_promoters
+# Date:            Mon Dec 21 14:51:43 2026
+# [ok]

@@ -1,0 +1,125 @@
+project:
+  target: "plant shikimate dehydrogenase (EC 1.1.1.25)"
+  stages: [S0, S1, S2, S3, S4, S5, S6, S7, S8]
+
+species:
+  - scientific_name: "Arabidopsis thaliana"
+    infraspecific_name: "ecotype Columbia"
+    assembly: "GCF_000001735.4"
+    assembly_name: "TAIR10.1"
+    annotation_release: "Annotation submitted by TAIR and Araport (2022-10-20)"
+  - scientific_name: "Oryza sativa Japonica Group"
+    infraspecific_name: "cultivar Nipponbare"
+    assembly: "GCF_034140825.1"
+    assembly_name: "AGIS1.0"
+    annotation_release: "GCF_034140825.1-RS_2024_06 (2024-06-21)"
+  - scientific_name: "Camellia sinensis"
+    infraspecific_name: "isolate YWXY; cultivar not reported"
+    assembly: "GCF_055761805.1"
+    assembly_name: "ASM5576180v1"
+    annotation_release: "GCF_055761805.1-RS_2026_04 (2026-04-17)"
+  - scientific_name: "Nicotiana tabacum"
+    infraspecific_name: null
+    assembly: null       # verify and freeze in expanded S1
+    assembly_name: null
+    annotation_release: null
+    ploidy_note: "allotetraploid; distinguish homeologs from paralogs where supported"
+  - scientific_name: "Cornus officinalis"
+    infraspecific_name: null
+    assembly: null       # verify and freeze in expanded S1
+    assembly_name: null
+    annotation_release: null
+  - scientific_name: "Pinus taeda"
+    infraspecific_name: null
+    assembly: null       # verify and freeze in expanded S1
+    assembly_name: null
+    annotation_release: null
+  - scientific_name: "Eucalyptus grandis"
+    infraspecific_name: null
+    assembly: null       # verify and freeze in expanded S1
+    assembly_name: null
+    annotation_release: null
+  - scientific_name: "Fragaria vesca"
+    infraspecific_name: null
+    assembly: null       # verify and freeze in expanded S1
+    assembly_name: null
+    annotation_release: null
+  - scientific_name: "Vitis vinifera"
+    infraspecific_name: null
+    assembly: null       # verify and freeze in expanded S1
+    assembly_name: null
+    annotation_release: null
+  - scientific_name: "Populus trichocarpa"
+    infraspecific_name: null
+    assembly: null       # verify and freeze in expanded S1
+    assembly_name: null
+    annotation_release: null
+
+promoter:
+  primary_bp: 2000
+  sensitivity_bp: 1500
+  anchor: "annotated translation start"
+  strand_aware: true
+  neighbor_overlap: "retain sequence, flag overlap, and report overlapped gene; do not silently clip"
+  chromosome_edge: "clip only at verified sequence boundary and flag shortened promoter"
+
+conditions:
+  confirmatory:
+    wound_JA: [wound, wounding, JA, MeJA, methyl_jasmonate]
+    ABA_related: [ABA, drought, salt]
+    light: [light, dark]
+  descriptive_or_exploratory: [SA, cold, pathogen]
+
+jaspar:
+  release: 2024
+  collection: "CORE plants"
+  scanner: "FIMO"
+  p_value_threshold: 1.0e-4
+  q_value_filter_at_scan: null
+  background_model: "estimate from the analyzed promoter set; record exact implementation"
+  merge_overlapping_same_matrix: true
+
+statistics:
+  primary_representation: "element-class presence/absence per promoter"
+  secondary_representation: "copy count per promoter"
+  nominal_alpha: 0.05
+  multiple_testing: "Benjamini-Hochberg"
+  fdr_threshold: 0.05
+  tests:
+    binary_association: "Fisher exact test"
+    continuous_two_group: "Mann-Whitney U test"
+    monotonic_association: "Spearman rank correlation"
+  effect_sizes:
+    fisher: "odds ratio with confidence interval when estimable"
+    mann_whitney: "rank-biserial correlation"
+    spearman: "rho with confidence interval when estimable"
+  minimum_rules:
+    fisher: "test only when both motif states and both response states are observed; otherwise descriptive"
+    mann_whitney: "test only with at least 3 independent observations per group; otherwise descriptive"
+    spearman: "test only with at least 6 independent observations and at least 3 distinct values in each variable; otherwise descriptive"
+  independence: "do not treat time points, technical replicates, transcripts of one locus, or repeated measures as independent genes"
+
+support_labels:
+  supported: "pre-registered direction matches, BH-FDR q < 0.05, and an effect size is reported"
+  not_supported: "an eligible pre-registered test has adequate contrasting observations but fails the FDR criterion or has an opposite effect; distinguish null from opposite-direction results"
+  inconclusive: "no suitable dataset, non-independent observations, insufficient variation/sample size, incompatible condition, or test not eligible"
+
+# Short controlled vocabulary; extend only through a documented mapping decision.
+element_classes:
+  light: [G-box, GT1-motif, "Box 4", GATA-motif, I-box, TCT-motif]
+  hormone_ABA: [ABRE]
+  hormone_JA: [CGTCA-motif, TGACG-motif]
+  hormone_SA: [TCA-element]
+  hormone_auxin: [TGA-element, AuxRR-core]
+  hormone_GA: [GARE-motif, P-box, TATC-box]
+  stress_wound_defense: [W-box, WUN-motif, "box S"]
+  stress_drought: [MBS, MYB, MYC]
+  stress_cold: [LTR]
+  stress_anaerobic: [ARE]
+
+core_promoter_excluded: [TATA-box, CAAT-box]
+
+low_confidence:
+  maximum_short_motif_length_bp: 5
+  nonspecific_descriptions: [unnamed, "protein binding site"]
+  ubiquitous_fraction_strictly_greater_than: 0.90

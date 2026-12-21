@@ -1,0 +1,27 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+XP_059631215.1       -          Shikimate_DH         PF01488.27   1.7e-43  149.4   0.1     5e-43  147.9   0.1   1.9   1   0   0   1   1   1   1 glutamyl-tRNA reductase 1, chloroplastic-like [Cornus florida]
+XP_059636272.1       -          Shikimate_DH         PF01488.27   6.4e-43  147.5   0.1   1.8e-42  146.1   0.1   1.8   1   0   0   1   1   1   1 glutamyl-tRNA reductase 1, chloroplastic-like [Cornus florida]
+XP_059647939.1       -          Shikimate_DH         PF01488.27   5.2e-42  144.6   0.1   1.2e-41  143.4   0.1   1.6   1   0   0   1   1   1   1 glutamyl-tRNA reductase 1, chloroplastic-like [Cornus florida]
+XP_059629161.1       -          Shikimate_DH         PF01488.27     3e-11   44.9   0.0   4.8e-11   44.3   0.0   1.3   1   0   0   1   1   1   1 protein SAR DEFICIENT 4 [Cornus florida]
+XP_059652599.1       -          Shikimate_DH         PF01488.27   5.7e-10   40.8   0.1   2.4e-09   38.7   0.0   2.1   3   0   0   3   3   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic-like [Cornus florida]
+XP_059632660.1       -          Shikimate_DH         PF01488.27     2e-08   35.8   0.2   8.5e-08   33.7   0.0   2.2   3   0   0   3   3   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X3 [Cornus florida]
+XP_059632659.1       -          Shikimate_DH         PF01488.27     2e-08   35.8   0.2   8.7e-08   33.7   0.0   2.1   3   0   0   3   3   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X2 [Cornus florida]
+XP_059632657.1       -          Shikimate_DH         PF01488.27   2.1e-08   35.7   0.2   8.8e-08   33.7   0.0   2.2   3   0   0   3   3   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X1 [Cornus florida]
+XP_059632658.1       -          Shikimate_DH         PF01488.27   2.1e-08   35.7   0.2   8.8e-08   33.7   0.0   2.2   3   0   0   3   3   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X1 [Cornus florida]
+XP_059652600.1       -          Shikimate_DH         PF01488.27   3.1e-08   35.2   0.0   6.8e-08   34.0   0.0   1.5   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic-like [Cornus florida]
+XP_059625763.1       -          Shikimate_DH         PF01488.27   4.4e-05   25.0   0.0   0.00012   23.5   0.0   1.7   1   1   0   1   1   0   0 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic-like isoform X4 [Cornus florida]
+XP_059625762.1       -          Shikimate_DH         PF01488.27   5.4e-05   24.7   0.0   0.00016   23.2   0.0   1.7   1   1   0   1   1   0   0 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic-like isoform X3 [Cornus florida]
+XP_059625761.1       -          Shikimate_DH         PF01488.27   5.4e-05   24.7   0.0   0.00016   23.1   0.0   1.7   1   1   0   1   1   0   0 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic-like isoform X2 [Cornus florida]
+XP_059625760.1       -          Shikimate_DH         PF01488.27   5.5e-05   24.7   0.0   0.00016   23.1   0.0   1.7   1   1   0   1   1   0   0 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic-like isoform X1 [Cornus florida]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      data/s1/PF01488.hmm
+# Target file:     -
+# Option settings: hmmsearch --tblout data/s1/hmm_results/GCF_030987335.1.PF01488.tbl --noali --cut_ga --cpu 2 data/s1/PF01488.hmm - 
+# Current dir:     /Users/eugenianikonorova/Documents/ITMO/Second_year/SDH_plant_promoters
+# Date:            Mon Dec 21 14:25:33 2026
+# [ok]

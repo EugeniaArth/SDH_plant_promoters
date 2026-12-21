@@ -1,0 +1,29 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+XP_010061573.2       -          Shikimate_DH         PF01488.27   4.3e-43  148.0   0.0   1.3e-42  146.4   0.0   1.9   1   0   0   1   1   1   1 glutamyl-tRNA reductase 1, chloroplastic [Eucalyptus grandis]
+XP_010060136.2       -          Shikimate_DH         PF01488.27   6.4e-42  144.2   0.1   1.6e-41  142.9   0.1   1.7   1   0   0   1   1   1   1 LOW QUALITY PROTEIN: glutamyl-tRNA reductase 1, chloroplastic [Eucalyptus grandis]
+XP_010038448.2       -          Shikimate_DH         PF01488.27   8.4e-11   43.4   0.0   1.4e-10   42.7   0.0   1.3   1   0   0   1   1   1   1 LOW QUALITY PROTEIN: protein SAR DEFICIENT 4 [Eucalyptus grandis]
+XP_010025117.2       -          Shikimate_DH         PF01488.27   5.1e-10   40.8   0.0   1.4e-09   39.4   0.0   1.6   2   0   0   2   2   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic [Eucalyptus grandis]
+XP_010031277.1       -          Shikimate_DH         PF01488.27   2.5e-09   38.6   0.3   2.3e-07   32.2   0.0   2.6   3   0   0   3   3   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X3 [Eucalyptus grandis]
+XP_010031278.1       -          Shikimate_DH         PF01488.27   2.5e-09   38.6   0.3   2.3e-07   32.2   0.0   2.6   3   0   0   3   3   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X3 [Eucalyptus grandis]
+XP_039170747.1       -          Shikimate_DH         PF01488.27   2.5e-09   38.6   0.3   2.3e-07   32.2   0.0   2.6   3   0   0   3   3   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X3 [Eucalyptus grandis]
+XP_039170755.1       -          Shikimate_DH         PF01488.27   2.5e-09   38.6   0.3   2.3e-07   32.2   0.0   2.6   3   0   0   3   3   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X3 [Eucalyptus grandis]
+XP_010031275.2       -          Shikimate_DH         PF01488.27   2.7e-09   38.5   0.3   2.5e-07   32.2   0.0   2.6   3   0   0   3   3   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X1 [Eucalyptus grandis]
+XP_010031276.2       -          Shikimate_DH         PF01488.27   2.9e-09   38.4   0.3   2.4e-07   32.2   0.0   2.6   3   0   0   3   3   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X2 [Eucalyptus grandis]
+XP_010025116.2       -          Shikimate_DH         PF01488.27     8e-09   37.0   0.0   1.6e-08   36.0   0.0   1.4   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic [Eucalyptus grandis]
+XP_010070003.2       -          Shikimate_DH         PF01488.27   1.1e-06   30.1   0.0   4.3e-06   28.1   0.0   1.9   2   0   0   2   2   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic [Eucalyptus grandis]
+XP_010047676.1       -          Shikimate_DH         PF01488.27   1.3e-05   26.5   0.0   2.2e-05   25.8   0.0   1.3   1   0   0   1   1   1   1 probable 3-hydroxyisobutyrate dehydrogenase-like 1, mitochondrial [Eucalyptus grandis]
+XP_010047674.2       -          Shikimate_DH         PF01488.27   1.4e-05   26.4   0.0   2.4e-05   25.7   0.0   1.3   1   0   0   1   1   1   1 LOW QUALITY PROTEIN: probable 3-hydroxyisobutyrate dehydrogenase-like 1, mitochondrial [Eucalyptus grandis]
+XP_039164239.1       -          Shikimate_DH         PF01488.27   1.7e-05   26.2   0.0   2.9e-05   25.5   0.0   1.3   1   0   0   1   1   1   1 probable 3-hydroxyisobutyrate dehydrogenase-like 1, mitochondrial [Eucalyptus grandis]
+XP_039167718.1       -          Shikimate_DH         PF01488.27   3.9e-05   25.0   0.2      0.16   13.3   0.0   2.2   2   0   0   2   2   0   0 flavin-containing monooxygenase FMO GS-OX-like 2 isoform X2 [Eucalyptus grandis]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      data/s1/PF01488.hmm
+# Target file:     -
+# Option settings: hmmsearch --tblout data/s1/hmm_results/GCF_016545825.1.PF01488.tbl --noali --cut_ga --cpu 2 data/s1/PF01488.hmm - 
+# Current dir:     /Users/eugenianikonorova/Documents/ITMO/Second_year/SDH_plant_promoters
+# Date:            Mon Dec 21 14:51:41 2026
+# [ok]

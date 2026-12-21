@@ -1,0 +1,24 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+XP_002301105.3       -          Shikimate_DH         PF01488.27   1.3e-43  149.9   0.0   4.3e-43  148.2   0.0   2.0   1   0   0   1   1   1   1 glutamyl-tRNA reductase 1, chloroplastic [Populus trichocarpa]
+XP_002313208.3       -          Shikimate_DH         PF01488.27   1.5e-43  149.6   0.1   3.6e-43  148.4   0.1   1.7   1   0   0   1   1   1   1 glutamyl-tRNA reductase 2 [Populus trichocarpa]
+XP_002298804.4       -          Shikimate_DH         PF01488.27   2.2e-43  149.1   0.2   4.7e-43  148.1   0.2   1.6   1   0   0   1   1   1   1 glutamyl-tRNA reductase 1, chloroplastic [Populus trichocarpa]
+XP_002305268.2       -          Shikimate_DH         PF01488.27   3.3e-11   44.9   0.1   7.6e-11   43.7   0.0   1.6   2   0   0   2   2   1   1 protein SAR DEFICIENT 4 [Populus trichocarpa]
+XP_002319582.1       -          Shikimate_DH         PF01488.27   1.2e-08   36.7   0.2   5.1e-08   34.6   0.0   2.1   3   0   0   3   3   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic [Populus trichocarpa]
+XP_002314474.1       -          Shikimate_DH         PF01488.27   4.3e-08   34.8   0.0   1.1e-07   33.5   0.0   1.7   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic [Populus trichocarpa]
+XP_024440456.1       -          Shikimate_DH         PF01488.27   3.5e-07   31.8   0.0   7.3e-07   30.8   0.0   1.5   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic [Populus trichocarpa]
+XP_002324452.2       -          Shikimate_DH         PF01488.27   1.8e-06   29.5   0.0   3.2e-06   28.8   0.0   1.3   1   0   0   1   1   1   1 probable 3-hydroxyisobutyrate dehydrogenase-like 1, mitochondrial [Populus trichocarpa]
+XP_006381087.3       -          Shikimate_DH         PF01488.27   2.5e-06   29.1   0.0       0.1   14.1   0.0   2.3   2   0   0   2   2   0   0 arogenate dehydrogenase 1, chloroplastic [Populus trichocarpa]
+XP_024460050.2       -          Shikimate_DH         PF01488.27   2.5e-06   29.1   0.0       0.1   14.1   0.0   2.3   2   0   0   2   2   0   0 arogenate dehydrogenase 1, chloroplastic [Populus trichocarpa]
+XP_052302981.1       -          Shikimate_DH         PF01488.27   3.9e-05   25.2   0.9      0.16   13.5   0.0   2.3   1   1   1   2   2   0   0 glyoxylate/hydroxypyruvate reductase HPR3-like [Populus trichocarpa]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      data/s1/PF01488.hmm
+# Target file:     -
+# Option settings: hmmsearch --tblout data/s1/hmm_results/GCF_000002775.5.PF01488.tbl --noali --cut_ga --cpu 2 data/s1/PF01488.hmm - 
+# Current dir:     /Users/eugenianikonorova/Documents/ITMO/Second_year/SDH_plant_promoters
+# Date:            Mon Dec 21 14:51:42 2026
+# [ok]

@@ -1,0 +1,21 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+XP_002285583.1       -          Shikimate_DH         PF01488.27     2e-43  149.0   0.2   4.9e-43  147.7   0.2   1.7   1   0   0   1   1   1   1 glutamyl-tRNA reductase 1, chloroplastic [Vitis vinifera]
+XP_002264428.1       -          Shikimate_DH         PF01488.27   9.6e-42  143.5   0.1   2.1e-41  142.4   0.1   1.6   1   0   0   1   1   1   1 glutamyl-tRNA reductase 1, chloroplastic [Vitis vinifera]
+XP_002275817.1       -          Shikimate_DH         PF01488.27   3.1e-10   41.4   0.4   1.3e-09   39.3   0.0   2.0   2   0   0   2   2   1   1 protein SAR DEFICIENT 4 [Vitis vinifera]
+XP_002277395.2       -          Shikimate_DH         PF01488.27   2.1e-09   38.7   0.1   1.2e-08   36.2   0.0   2.1   2   0   0   2   2   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X1 [Vitis vinifera]
+XP_010649799.1       -          Shikimate_DH         PF01488.27   2.1e-09   38.7   0.1   1.2e-08   36.2   0.0   2.1   2   0   0   2   2   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X2 [Vitis vinifera]
+XP_002270232.1       -          Shikimate_DH         PF01488.27   7.5e-09   36.9   0.0   1.8e-08   35.7   0.0   1.6   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic [Vitis vinifera]
+XP_002270188.1       -          Shikimate_DH         PF01488.27   1.2e-08   36.2   0.0   2.6e-08   35.2   0.0   1.5   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic [Vitis vinifera]
+XP_002283629.2       -          Shikimate_DH         PF01488.27   4.9e-07   31.0   0.0   8.7e-07   30.2   0.0   1.3   1   0   0   1   1   1   1 probable 3-hydroxyisobutyrate dehydrogenase-like 1, mitochondrial [Vitis vinifera]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      data/s1/PF01488.hmm
+# Target file:     -
+# Option settings: hmmsearch --tblout data/s1/hmm_results/GCF_030704535.1.PF01488.tbl --noali --cut_ga --cpu 2 data/s1/PF01488.hmm - 
+# Current dir:     /Users/eugenianikonorova/Documents/ITMO/Second_year/SDH_plant_promoters
+# Date:            Mon Dec 21 14:51:42 2026
+# [ok]

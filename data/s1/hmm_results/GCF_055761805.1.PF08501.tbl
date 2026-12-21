@@ -1,0 +1,23 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+XP_028061402.2       -          Shikimate_dh_N       PF08501.18   1.3e-25   91.6   0.0   2.9e-25   90.6   0.0   1.6   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X1 [Camellia sinensis]
+XP_028061403.2       -          Shikimate_dh_N       PF08501.18   1.4e-25   91.6   0.0   2.8e-25   90.6   0.0   1.6   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X2 [Camellia sinensis]
+XP_028061112.2       -          Shikimate_dh_N       PF08501.18   3.5e-23   83.9   0.0   8.7e-23   82.6   0.0   1.7   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic [Camellia sinensis]
+XP_028099796.1       -          Shikimate_dh_N       PF08501.18   1.1e-22   82.3   0.0   2.2e-22   81.3   0.0   1.5   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X2 [Camellia sinensis]
+XP_028099794.1       -          Shikimate_dh_N       PF08501.18   1.3e-22   82.1   0.0   2.6e-22   81.1   0.0   1.6   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X1 [Camellia sinensis]
+XP_082771294.1       -          Shikimate_dh_N       PF08501.18   6.3e-22   79.9   0.0   1.9e-21   78.3   0.0   1.9   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic-like isoform X1 [Camellia sinensis]
+XP_082771295.1       -          Shikimate_dh_N       PF08501.18   6.9e-22   79.7   0.0   1.9e-21   78.4   0.0   1.8   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic-like isoform X2 [Camellia sinensis]
+XP_028061111.2       -          Shikimate_dh_N       PF08501.18   1.5e-20   75.5   0.0   4.2e-20   74.0   0.0   1.8   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X3 [Camellia sinensis]
+XP_028061109.2       -          Shikimate_dh_N       PF08501.18   1.5e-20   75.4   0.0   4.4e-20   74.0   0.0   1.8   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X2 [Camellia sinensis]
+XP_082771232.1       -          Shikimate_dh_N       PF08501.18   1.6e-20   75.4   0.0   4.4e-20   74.0   0.0   1.8   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X1 [Camellia sinensis]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      data/s1/PF08501.hmm
+# Target file:     -
+# Option settings: hmmsearch --tblout data/s1/hmm_results/GCF_055761805.1.PF08501.tbl --noali --cut_ga --cpu 2 data/s1/PF08501.hmm - 
+# Current dir:     /Users/eugenianikonorova/Documents/ITMO/Second_year/SDH_plant_promoters
+# Date:            Mon Dec 21 11:32:47 2026
+# [ok]

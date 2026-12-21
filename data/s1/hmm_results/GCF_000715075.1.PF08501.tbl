@@ -1,0 +1,33 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+XP_075113303.1       -          Shikimate_dh_N       PF08501.18   3.1e-26   93.7   0.0     8e-26   92.4   0.0   1.7   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X2 [Nicotiana tabacum]
+XP_075113302.1       -          Shikimate_dh_N       PF08501.18   3.2e-26   93.7   0.0   8.1e-26   92.4   0.0   1.7   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X1 [Nicotiana tabacum]
+XP_016441956.2       -          Shikimate_dh_N       PF08501.18   7.3e-26   92.5   0.0   1.9e-25   91.1   0.0   1.8   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic-like isoform X6 [Nicotiana tabacum]
+XP_016441955.2       -          Shikimate_dh_N       PF08501.18   7.5e-26   92.5   0.0     2e-25   91.1   0.0   1.8   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic-like isoform X5 [Nicotiana tabacum]
+XP_016441958.1       -          Shikimate_dh_N       PF08501.18   7.6e-26   92.5   0.0     2e-25   91.1   0.0   1.8   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic-like isoform X4 [Nicotiana tabacum]
+XP_016441957.1       -          Shikimate_dh_N       PF08501.18   7.8e-26   92.4   0.0     2e-25   91.1   0.0   1.8   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic-like isoform X3 [Nicotiana tabacum]
+XP_075100240.1       -          Shikimate_dh_N       PF08501.18   8.1e-26   92.4   0.0   2.1e-25   91.0   0.0   1.8   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic-like isoform X2 [Nicotiana tabacum]
+XP_075100239.1       -          Shikimate_dh_N       PF08501.18   8.3e-26   92.3   0.0   2.1e-25   91.0   0.0   1.8   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic-like isoform X1 [Nicotiana tabacum]
+XP_075085583.1       -          Shikimate_dh_N       PF08501.18     1e-25   92.0   0.0   2.7e-25   90.7   0.0   1.8   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X2 [Nicotiana tabacum]
+XP_075085582.1       -          Shikimate_dh_N       PF08501.18     1e-25   92.0   0.0   2.7e-25   90.7   0.0   1.8   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X1 [Nicotiana tabacum]
+XP_075075262.1       -          Shikimate_dh_N       PF08501.18   2.8e-23   84.2   0.0   9.9e-23   82.5   0.0   2.0   2   0   0   2   2   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X2 [Nicotiana tabacum]
+XP_075075261.1       -          Shikimate_dh_N       PF08501.18   2.8e-23   84.2   0.0     1e-22   82.4   0.0   2.0   2   0   0   2   2   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X1 [Nicotiana tabacum]
+XP_016456010.1       -          Shikimate_dh_N       PF08501.18   3.1e-23   84.1   0.0   9.9e-23   82.5   0.0   1.9   2   0   0   2   2   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X2 [Nicotiana tabacum]
+XP_016456009.1       -          Shikimate_dh_N       PF08501.18   3.2e-23   84.1   0.0     1e-22   82.4   0.0   1.9   2   0   0   2   2   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X1 [Nicotiana tabacum]
+XP_016441584.1       -          Shikimate_dh_N       PF08501.18   9.8e-23   82.5   0.0   2.2e-22   81.3   0.0   1.6   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X4 [Nicotiana tabacum]
+XP_075103925.1       -          Shikimate_dh_N       PF08501.18   9.8e-23   82.5   0.0   2.2e-22   81.3   0.0   1.6   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X4 [Nicotiana tabacum]
+XP_075103924.1       -          Shikimate_dh_N       PF08501.18     1e-22   82.4   0.0   2.3e-22   81.3   0.0   1.6   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X3 [Nicotiana tabacum]
+NP_001312170.1       -          Shikimate_dh_N       PF08501.18   1.1e-22   82.4   0.0   2.8e-22   81.0   0.0   1.8   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic-like [Nicotiana tabacum]
+XP_016441583.1       -          Shikimate_dh_N       PF08501.18   1.1e-22   82.3   0.0   2.8e-22   81.0   0.0   1.7   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X1 [Nicotiana tabacum]
+XP_075103923.1       -          Shikimate_dh_N       PF08501.18   1.2e-22   82.3   0.0   2.8e-22   81.0   0.0   1.7   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X2 [Nicotiana tabacum]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      data/s1/PF08501.hmm
+# Target file:     -
+# Option settings: hmmsearch --tblout data/s1/hmm_results/GCF_000715075.1.PF08501.tbl --noali --cut_ga --cpu 2 data/s1/PF08501.hmm - 
+# Current dir:     /Users/eugenianikonorova/Documents/ITMO/Second_year/SDH_plant_promoters
+# Date:            Mon Dec 21 14:25:33 2026
+# [ok]

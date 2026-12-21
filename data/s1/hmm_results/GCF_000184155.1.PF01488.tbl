@@ -1,0 +1,22 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+XP_004292447.1       -          Shikimate_DH         PF01488.27   2.8e-44  150.9   0.1   8.2e-44  149.4   0.1   1.9   1   0   0   1   1   1   1 PREDICTED: glutamyl-tRNA reductase 2, chloroplastic-like [Fragaria vesca subsp. vesca]
+XP_004299831.1       -          Shikimate_DH         PF01488.27   2.9e-43  147.6   0.1   7.4e-43  146.3   0.1   1.8   1   0   0   1   1   1   1 PREDICTED: glutamyl-tRNA reductase 1, chloroplastic [Fragaria vesca subsp. vesca]
+XP_004308045.1       -          Shikimate_DH         PF01488.27   4.3e-11   43.4   0.0     1e-10   42.2   0.0   1.6   2   0   0   2   2   1   1 PREDICTED: uncharacterized protein P11E10.01 [Fragaria vesca subsp. vesca]
+XP_004288087.1       -          Shikimate_DH         PF01488.27   7.6e-09   36.1   0.1   5.1e-08   33.5   0.0   2.4   2   0   0   2   2   1   1 PREDICTED: bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic-like isoform X2 [Fragaria vesca subsp. vesca]
+XP_004302480.1       -          Shikimate_DH         PF01488.27   2.2e-08   34.6   0.0   4.2e-08   33.7   0.0   1.4   1   0   0   1   1   1   1 PREDICTED: bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic-like [Fragaria vesca subsp. vesca]
+XP_004289250.1       -          Shikimate_DH         PF01488.27   4.6e-07   30.3   0.0   1.5e-06   28.7   0.0   1.9   2   0   0   2   2   1   1 PREDICTED: bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic-like [Fragaria vesca subsp. vesca]
+XP_004287479.1       -          Shikimate_DH         PF01488.27   5.6e-07   30.1   0.0   9.5e-07   29.3   0.0   1.3   1   0   0   1   1   1   1 PREDICTED: probable 3-hydroxyisobutyrate dehydrogenase-like 1, mitochondrial-like [Fragaria vesca subsp. vesca]
+XP_004302479.1       -          Shikimate_DH         PF01488.27   6.4e-07   29.9   0.1   2.7e-06   27.8   0.0   2.0   3   0   0   3   3   1   1 PREDICTED: bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic-like [Fragaria vesca subsp. vesca]
+XP_004294335.1       -          Shikimate_DH         PF01488.27   1.7e-05   25.2   0.6   2.7e-05   24.6   0.0   1.6   2   0   0   2   2   1   1 PREDICTED: glyoxylate/succinic semialdehyde reductase 1-like [Fragaria vesca subsp. vesca]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      data/s1/PF01488.hmm
+# Target file:     -
+# Option settings: hmmsearch --tblout data/s1/hmm_results/GCF_000184155.1.PF01488.tbl --noali --cut_ga --cpu 2 data/s1/PF01488.hmm - 
+# Current dir:     /Users/eugenianikonorova/Documents/ITMO/Second_year/SDH_plant_promoters
+# Date:            Mon Dec 21 14:25:34 2026
+# [ok]

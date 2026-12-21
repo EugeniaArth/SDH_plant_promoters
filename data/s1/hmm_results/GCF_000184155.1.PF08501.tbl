@@ -1,0 +1,17 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+XP_004288087.1       -          Shikimate_dh_N       PF08501.18   3.1e-27   95.0   0.0   7.5e-27   93.8   0.0   1.7   1   0   0   1   1   1   1 PREDICTED: bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic-like isoform X2 [Fragaria vesca subsp. vesca]
+XP_004302480.1       -          Shikimate_dh_N       PF08501.18   3.4e-25   88.5   0.0     9e-25   87.1   0.0   1.8   1   0   0   1   1   1   1 PREDICTED: bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic-like [Fragaria vesca subsp. vesca]
+XP_004289250.1       -          Shikimate_dh_N       PF08501.18   3.9e-25   88.3   0.0   8.1e-25   87.3   0.0   1.6   1   0   0   1   1   1   1 PREDICTED: bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic-like [Fragaria vesca subsp. vesca]
+XP_004302479.1       -          Shikimate_dh_N       PF08501.18     4e-21   75.4   0.0   9.7e-21   74.2   0.0   1.7   1   0   0   1   1   1   1 PREDICTED: bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic-like [Fragaria vesca subsp. vesca]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      data/s1/PF08501.hmm
+# Target file:     -
+# Option settings: hmmsearch --tblout data/s1/hmm_results/GCF_000184155.1.PF08501.tbl --noali --cut_ga --cpu 2 data/s1/PF08501.hmm - 
+# Current dir:     /Users/eugenianikonorova/Documents/ITMO/Second_year/SDH_plant_promoters
+# Date:            Mon Dec 21 14:25:34 2026
+# [ok]

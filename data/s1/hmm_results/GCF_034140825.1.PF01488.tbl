@@ -1,0 +1,28 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+NP_001410009.1       -          Shikimate_DH         PF01488.27   1.2e-43  149.8   0.3     3e-43  148.4   0.3   1.8   1   0   0   1   1   1   1 glutamyl-tRNA reductase, chloroplastic [Oryza sativa Japonica Group]
+XP_015612994.1       -          Shikimate_DH         PF01488.27   2.9e-09   38.3   0.0   5.9e-09   37.3   0.0   1.4   1   0   0   1   1   1   1 protein SAR DEFICIENT 4 [Oryza sativa Japonica Group]
+XP_015620683.1       -          Shikimate_DH         PF01488.27   3.8e-09   38.0   0.2   3.7e-07   31.5   0.0   2.5   2   0   0   2   2   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X3 [Oryza sativa Japonica Group]
+XP_015620680.1       -          Shikimate_DH         PF01488.27     4e-09   37.9   0.2   3.9e-07   31.4   0.0   2.5   2   0   0   2   2   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X1 [Oryza sativa Japonica Group]
+XP_015621153.1       -          Shikimate_DH         PF01488.27   6.6e-09   37.2   0.4   5.8e-08   34.1   0.1   2.5   3   0   0   3   3   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic [Oryza sativa Japonica Group]
+XP_015621155.1       -          Shikimate_DH         PF01488.27   8.9e-09   36.8   0.3   3.1e-07   31.8   0.2   2.7   3   0   0   3   3   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic [Oryza sativa Japonica Group]
+XP_015620684.1       -          Shikimate_DH         PF01488.27   1.2e-08   36.4   0.1   3.7e-07   31.5   0.0   2.5   2   0   0   2   2   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X4 [Oryza sativa Japonica Group]
+XP_015620681.1       -          Shikimate_DH         PF01488.27   1.2e-08   36.3   0.1   3.9e-07   31.5   0.0   2.5   2   0   0   2   2   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X2 [Oryza sativa Japonica Group]
+XP_015615781.1       -          Shikimate_DH         PF01488.27   8.8e-08   33.5   0.0     0.022   16.0   0.0   2.7   2   0   0   2   2   0   0 ubiquitin-like modifier-activating enzyme atg7 isoform X2 [Oryza sativa Japonica Group]
+XP_015615773.1       -          Shikimate_DH         PF01488.27   8.8e-08   33.5   0.0     0.022   16.0   0.0   2.7   2   0   0   2   2   0   0 ubiquitin-like modifier-activating enzyme atg7 isoform X1 [Oryza sativa Japonica Group]
+XP_066162068.1       -          Shikimate_DH         PF01488.27   4.7e-06   27.9   0.0     7e-06   27.4   0.0   1.2   1   0   0   1   1   1   1 uncharacterized isoform X1 [Oryza sativa Japonica Group]
+NP_001415146.1       -          Shikimate_DH         PF01488.27   5.7e-06   27.7   0.0   8.8e-06   27.1   0.0   1.3   1   0   0   1   1   1   1 uncharacterized LOC4351451 [Oryza sativa Japonica Group]
+NP_001410080.1       -          Shikimate_DH         PF01488.27   5.9e-06   27.6   0.0   9.5e-06   26.9   0.0   1.3   1   0   0   1   1   1   1 uncharacterized LOC9271908 [Oryza sativa Japonica Group]
+XP_015624410.1       -          Shikimate_DH         PF01488.27   9.7e-06   26.9   0.0   1.7e-05   26.2   0.0   1.3   1   0   0   1   1   1   1 probable 3-hydroxyisobutyrate dehydrogenase-like 1, mitochondrial [Oryza sativa Japonica Group]
+XP_015643302.1       -          Shikimate_DH         PF01488.27   4.2e-05   24.8   0.1      0.53   11.6   0.0   2.7   3   0   0   3   3   0   0 probable indole-3-pyruvate monooxygenase YUCCA10 [Oryza sativa Japonica Group]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      data/s1/PF01488.hmm
+# Target file:     -
+# Option settings: hmmsearch --tblout data/s1/hmm_results/GCF_034140825.1.PF01488.tbl --noali --cut_ga --cpu 2 data/s1/PF01488.hmm - 
+# Current dir:     /Users/eugenianikonorova/Documents/ITMO/Second_year/SDH_plant_promoters
+# Date:            Mon Dec 21 11:32:46 2026
+# [ok]

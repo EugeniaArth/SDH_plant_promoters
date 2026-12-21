@@ -1,0 +1,127 @@
+project:
+  target: "plant shikimate dehydrogenase (EC 1.1.1.25)"
+  stages: [S0, S1, S2, S3, S4, S5, S6, S7, S8]
+
+species:
+  - scientific_name: "Arabidopsis thaliana"
+    infraspecific_name: "ecotype Columbia"
+    assembly: "GCF_000001735.4"
+    assembly_name: "TAIR10.1"
+    annotation_release: "Annotation submitted by TAIR and Araport (2022-10-20)"
+  - scientific_name: "Oryza sativa Japonica Group"
+    infraspecific_name: "cultivar Nipponbare"
+    assembly: "GCF_034140825.1"
+    assembly_name: "AGIS1.0"
+    annotation_release: "GCF_034140825.1-RS_2024_06 (2024-06-21)"
+  - scientific_name: "Camellia sinensis"
+    infraspecific_name: "isolate YWXY; cultivar not reported"
+    assembly: "GCF_055761805.1"
+    assembly_name: "ASM5576180v1"
+    annotation_release: "GCF_055761805.1-RS_2026_04 (2026-04-17)"
+  - scientific_name: "Nicotiana tabacum"
+    infraspecific_name: "cultivar K326"
+    assembly: "GCF_000715075.1"
+    assembly_name: "ASM71507v2"
+    annotation_release: "GCF_000715075.1-RS_2025_07 (2025-07-03)"
+    ploidy_note: "allotetraploid; homeolog assignment unresolved from the protein package"
+  - scientific_name: "Cornus florida"
+    infraspecific_name: "cultivar Cherokee Brave"
+    assembly: "GCF_030987335.1"
+    assembly_name: "ASM3098733v1"
+    annotation_release: "GCF_030987335.1-RS_2023_09 (2023-09-21)"
+    scope_note: "replaced Cornus officinalis during expanded S1; species are not interchangeable"
+  - scientific_name: "Pinus taeda"
+    infraspecific_name: null
+    assembly: "GCA_000404065.3"
+    assembly_name: "Ptaeda2.0"
+    annotation_release: "TreeGenes Pita v2.01 peptide annotation"
+    annotation_source: "https://treegenesdb.org/FTP/Genomes/Pita/v2.01/annotation/"
+  - scientific_name: "Eucalyptus grandis"
+    infraspecific_name: "isolate ANBG69807.140"
+    assembly: "GCF_016545825.1"
+    assembly_name: "ASM1654582v1"
+    annotation_release: "NCBI Eucalyptus grandis Annotation Release 102 (2021-02-02)"
+  - scientific_name: "Fragaria vesca"
+    infraspecific_name: "subsp. vesca"
+    assembly: "GCF_000184155.1"
+    assembly_name: "FraVesHawaii_1.0"
+    annotation_release: "NCBI Fragaria vesca Annotation Release 101 (2015-03-02)"
+  - scientific_name: "Vitis vinifera"
+    infraspecific_name: "cultivar Pinot Noir 40024"
+    assembly: "GCF_030704535.1"
+    assembly_name: "ASM3070453v1"
+    annotation_release: "GCF_030704535.1-RS_2023_09 (2023-09-14)"
+  - scientific_name: "Populus trichocarpa"
+    infraspecific_name: "isolate Nisqually-1"
+    assembly: "GCF_000002775.5"
+    assembly_name: "P.trichocarpa_v4.1"
+    annotation_release: "NCBI Populus trichocarpa Annotation Release 102 (2022-12-02)"
+
+promoter:
+  primary_bp: 2000
+  sensitivity_bp: 1500
+  anchor: "annotated translation start"
+  strand_aware: true
+  neighbor_overlap: "retain sequence, flag overlap, and report overlapped gene; do not silently clip"
+  chromosome_edge: "clip only at verified sequence boundary and flag shortened promoter"
+
+conditions:
+  confirmatory:
+    wound_JA: [wound, wounding, JA, MeJA, methyl_jasmonate]
+    ABA_related: [ABA, drought, salt]
+    light: [light, dark]
+  descriptive_or_exploratory: [SA, cold, pathogen]
+
+jaspar:
+  release: 2024
+  collection: "CORE plants"
+  scanner: "FIMO"
+  p_value_threshold: 1.0e-4
+  q_value_filter_at_scan: null
+  background_model: "estimate from the analyzed promoter set; record exact implementation"
+  merge_overlapping_same_matrix: true
+
+statistics:
+  primary_representation: "element-class presence/absence per promoter"
+  secondary_representation: "copy count per promoter"
+  nominal_alpha: 0.05
+  multiple_testing: "Benjamini-Hochberg"
+  fdr_threshold: 0.05
+  tests:
+    binary_association: "Fisher exact test"
+    continuous_two_group: "Mann-Whitney U test"
+    monotonic_association: "Spearman rank correlation"
+  effect_sizes:
+    fisher: "odds ratio with confidence interval when estimable"
+    mann_whitney: "rank-biserial correlation"
+    spearman: "rho with confidence interval when estimable"
+  minimum_rules:
+    fisher: "test only when both motif states and both response states are observed; otherwise descriptive"
+    mann_whitney: "test only with at least 3 independent observations per group; otherwise descriptive"
+    spearman: "test only with at least 6 independent observations and at least 3 distinct values in each variable; otherwise descriptive"
+  independence: "do not treat time points, technical replicates, transcripts of one locus, or repeated measures as independent genes"
+
+support_labels:
+  supported: "pre-registered direction matches, BH-FDR q < 0.05, and an effect size is reported"
+  not_supported: "an eligible pre-registered test has adequate contrasting observations but fails the FDR criterion or has an opposite effect; distinguish null from opposite-direction results"
+  inconclusive: "no suitable dataset, non-independent observations, insufficient variation/sample size, incompatible condition, or test not eligible"
+
+# Short controlled vocabulary; extend only through a documented mapping decision.
+element_classes:
+  light: [G-box, GT1-motif, "Box 4", GATA-motif, I-box, TCT-motif]
+  hormone_ABA: [ABRE]
+  hormone_JA: [CGTCA-motif, TGACG-motif]
+  hormone_SA: [TCA-element]
+  hormone_auxin: [TGA-element, AuxRR-core]
+  hormone_GA: [GARE-motif, P-box, TATC-box]
+  stress_wound_defense: [W-box, WUN-motif, "box S"]
+  stress_drought: [MBS, MYB, MYC]
+  stress_cold: [LTR]
+  stress_anaerobic: [ARE]
+
+core_promoter_excluded: [TATA-box, CAAT-box]
+
+low_confidence:
+  maximum_short_motif_length_bp: 5
+  nonspecific_descriptions: [unnamed, "protein binding site"]
+  ubiquitous_fraction_strictly_greater_than: 0.90

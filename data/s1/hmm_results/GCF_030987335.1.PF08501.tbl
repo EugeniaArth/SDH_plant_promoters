@@ -1,0 +1,24 @@
+#                                                               --- full sequence ---- --- best 1 domain ---- --- domain number estimation ----
+# target name        accession  query name           accession    E-value  score  bias   E-value  score  bias   exp reg clu  ov env dom rep inc description of target
+#------------------- ---------- -------------------- ---------- --------- ------ ----- --------- ------ -----   --- --- --- --- --- --- --- --- ---------------------
+XP_059632659.1       -          Shikimate_dh_N       PF08501.18     2e-24   87.0   0.0   5.3e-24   85.7   0.0   1.8   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X2 [Cornus florida]
+XP_059632657.1       -          Shikimate_dh_N       PF08501.18     2e-24   87.0   0.0   5.3e-24   85.6   0.0   1.8   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X1 [Cornus florida]
+XP_059632658.1       -          Shikimate_dh_N       PF08501.18     2e-24   87.0   0.0   5.3e-24   85.6   0.0   1.8   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X1 [Cornus florida]
+XP_059632660.1       -          Shikimate_dh_N       PF08501.18   2.1e-24   87.0   0.0   5.1e-24   85.7   0.0   1.7   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic isoform X3 [Cornus florida]
+XP_059652600.1       -          Shikimate_dh_N       PF08501.18   9.8e-24   84.8   0.1   4.7e-23   82.6   0.1   2.2   2   0   0   2   2   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic-like [Cornus florida]
+XP_059652601.1       -          Shikimate_dh_N       PF08501.18     3e-23   83.2   0.0   8.8e-23   81.7   0.0   1.9   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic-like [Cornus florida]
+XP_059625763.1       -          Shikimate_dh_N       PF08501.18   2.2e-22   80.5   0.0   4.1e-22   79.6   0.0   1.5   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic-like isoform X4 [Cornus florida]
+XP_059625762.1       -          Shikimate_dh_N       PF08501.18   2.3e-22   80.4   0.0   5.2e-22   79.3   0.0   1.6   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic-like isoform X3 [Cornus florida]
+XP_059625761.1       -          Shikimate_dh_N       PF08501.18   2.5e-22   80.3   0.0   5.3e-22   79.2   0.0   1.6   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic-like isoform X2 [Cornus florida]
+XP_059625760.1       -          Shikimate_dh_N       PF08501.18   2.5e-22   80.3   0.0   5.3e-22   79.2   0.0   1.6   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic-like isoform X1 [Cornus florida]
+XP_059652599.1       -          Shikimate_dh_N       PF08501.18   2.1e-19   70.9   0.0   4.9e-19   69.7   0.0   1.7   1   0   0   1   1   1   1 bifunctional 3-dehydroquinate dehydratase/shikimate dehydrogenase, chloroplastic-like [Cornus florida]
+#
+# Program:         hmmsearch
+# Version:         3.4 (Aug 2023)
+# Pipeline mode:   SEARCH
+# Query file:      data/s1/PF08501.hmm
+# Target file:     -
+# Option settings: hmmsearch --tblout data/s1/hmm_results/GCF_030987335.1.PF08501.tbl --noali --cut_ga --cpu 2 data/s1/PF08501.hmm - 
+# Current dir:     /Users/eugenianikonorova/Documents/ITMO/Second_year/SDH_plant_promoters
+# Date:            Mon Dec 21 14:25:34 2026
+# [ok]
